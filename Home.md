@@ -1,6 +1,6 @@
 # `Sanctuary`
 
-## This project is being made to emulate the AirBnb web application. More features and specific styling will be implemented soon, At the moment CRUD for two features have mostly been completed thus far. Locations you can find to rent out are set to test their loading, creation, editing, and delete abilities. The second feature completed involving reviews for said locations are set to test for Create, read, and delete. Both features have their user authorization and input requirements enabled.
+## This project is being made to emulate the AirBnb web application. More features and specific styling will be implemented soon. At the moment CRUD for two features have mostly been completed thus far. Locations you can find to rent out are set to test their loading, creation, editing, and delete abilities. The second feature completed involving reviews for said locations are set to test for Create, read, and delete. Both features have their user authorization and input requirements enabled.
 
 ## API Documentation
 
