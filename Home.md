@@ -1,10 +1,6 @@
 # `Sanctuary`
 
-## This project is being made to emulate the AirBnb web application.
-
-## Database Schema Design
-
-![airBnb_schema](https://user-images.githubusercontent.com/107887726/213969442-be4e02cf-e1e6-4d45-932a-6fb3617067ff.jpg)
+## This project is being made to emulate the AirBnb web application. More features and specific styling will be implemented soon, At the moment CRUD for two features have mostly been completed thus far. Locations you can find to rent out are set to test their loading, creation, editing, and delete abilities. The second feature completed involving reviews for said locations are set to test for Create, read, and delete. Both features have their user authorization and input requirements enabled.
 
 ## API Documentation
 
@@ -1494,6 +1490,11 @@ Return spots filtered by query parameters.
       ]
     }
     ```
+
+
+## Database Schema Design
+
+![airBnb_schema](https://user-images.githubusercontent.com/107887726/213969442-be4e02cf-e1e6-4d45-932a-6fb3617067ff.jpg)
 
 # Redux Pseudo code
 
