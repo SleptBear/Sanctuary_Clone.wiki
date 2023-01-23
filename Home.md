@@ -4,7 +4,7 @@
 
 ## Database Schema Design
 
-![Getting Started](./frontend/images/airBnb_schema.jpg)
+![airBnb_schema](https://user-images.githubusercontent.com/107887726/213969442-be4e02cf-e1e6-4d45-932a-6fb3617067ff.jpg)
 
 ## API Documentation
 
