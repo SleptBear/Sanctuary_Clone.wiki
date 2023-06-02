@@ -1,4 +1,4 @@
-# `Sanctuary`
+# `Welcome to the Sanctuary Wiki!`
 
 ## API Documentation
 
